@@ -1,0 +1,23 @@
+{
+  "name": "agents-md-impact",
+  "version": "1.0.0",
+  "description": "Catch Codex instruction budget regressions between Git revisions",
+  "license": "MIT",
+  "author": "Abdallah Mosulhy",
+  "repository": "github:abdallah-mosulhy/agents-md-impact",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "agents-md-impact": "impact.mjs"
+  },
+  "files": [
+    "impact.mjs",
+    "report.mjs",
+    "README_AR.md"
+  ],
+  "scripts": {
+    "test": "node --test"
+  }
+}
