@@ -4,6 +4,8 @@
 
 ## تجربة من غير أي إعدادات
 
+[نزّل التقرير التفاعلي](https://github.com/abdallah-mosulhy/agents-md-impact/releases/latest/download/index.html) وافتح ملف `index.html` في المتصفح مباشرة. لو عايز تولّده بنفسك، شغّل الأمر ده من مجلد المشروع.
+
 ```sh
 node impact.mjs --demo --html report.html
 ```
