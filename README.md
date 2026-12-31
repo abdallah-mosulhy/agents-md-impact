@@ -2,9 +2,9 @@
 
 **Will a longer root `AGENTS.md` cut off instructions in another package?** Compare two Git snapshots, see the first missing line per directory and fail CI only when coverage gets worse.
 
-[Download the interactive example](https://github.com/abdallah-mosulhy/agents-md-impact/releases/latest/download/index.html) · [العربية](README_AR.md)
+[Open the live demo](https://abdallah-mosulhy.github.io/agents-md-impact/) · [Download for offline use](https://github.com/abdallah-mosulhy/agents-md-impact/releases/latest/download/index.html) · [العربية](README_AR.md)
 
-Open the downloaded `index.html` locally to explore the sample. No setup or repository access needed.
+Try the interactive example in your browser or open the downloaded `index.html` locally. No setup or repository access needed.
 
 Node.js 20+ and Git. No packages, model calls, API keys or account required.
 
