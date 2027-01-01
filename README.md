@@ -1,8 +1,10 @@
-# agents-md-impact
+# AGENTS.md Impact · Codex instruction coverage across Git revisions
 
 **Will a longer root `AGENTS.md` cut off instructions in another package?** Compare two Git snapshots, see the first missing line per directory and fail CI only when coverage gets worse.
 
-[Open the live demo](https://abdallah-mosulhy.github.io/agents-md-impact/) · [Download for offline use](https://github.com/abdallah-mosulhy/agents-md-impact/releases/latest/download/index.html) · [العربية](README_AR.md)
+[Open the live demo](https://abdallah-mosulhy.github.io/agents-md-impact/) · [Download for offline use](https://github.com/abdallah-mosulhy/agents-md-impact/releases/latest/download/index.html) · [العربية](README_AR.md) · [More examples](https://abdallah-mosulhy.github.io/kitfold-html/examples.html)
+
+[![Filter regressions and inspect an affected AGENTS.md scope](walkthrough.gif)](https://abdallah-mosulhy.github.io/agents-md-impact/)
 
 Try the interactive example in your browser or open the downloaded `index.html` locally. No setup or repository access needed.
 
@@ -79,3 +81,8 @@ This covers project instructions only. It does not infer model behavior, read ho
 Use UTF-8 files with exact names. Symlinks and instruction files larger than 16 MiB are refused. Reports omit instruction bodies. They include file paths, byte counts and line numbers, so review them before sharing. The example on this page uses synthetic data.
 
 Run `node --test` for the unit suite and a disposable Git integration test. See [LICENSE](LICENSE) for the MIT terms.
+
+## Related tools
+
+- [Skillpack Diff](https://github.com/abdallah-mosulhy/skillpack-diff) — Trace missing SKILL.md references through an installed package.
+- [Branch Bind](https://github.com/abdallah-mosulhy/branch-bind) — Catch Python arguments that change meaning after a clean merge.
